@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Anam Khan — AI & Full-Stack Developer</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">AK</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#education">Education</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#about" onclick="closeMenu()">About</a></li>
+            <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
+            <li><a href="#certifications" onclick="closeMenu()">Certifications</a></li>
+            <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
+            <li><a href="#education" onclick="closeMenu()">Education</a></li>
+            <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+        </ul>
+    </div>
+
+    <section class="hero" id="home">
+        <div class="hero-blob-mid"></div>
+        <div class="hero-badge"><span class="dot"></span> Open to Internship Opportunities</div>
+        <h1 class="hero-title"><span class="white">Anam</span> <span class="gold">Khan</span></h1>
+        <p class="hero-sub">AI & Full-Stack Developer passionate about building innovative web applications and
+            intelligent digital solutions.</p>
+        <div class="hero-meta">
+            <span><i class="fas fa-location-dot"></i> Uttar Pradesh, India</span>
+            <span class="dot-sep">•</span>
+            <span><i class="fas fa-graduation-cap"></i> B.Tech CSE — DDU Gorakhpur</span>
+        </div>
+        <div class="hero-btns">
+            <a href="#contact" class="btn btn-gold">Get in Touch</a>
+            <a href="#projects" class="btn btn-outline">View Projects</a>
+        </div>
+        <div class="hero-scroll"><i class="fas fa-chevron-down"></i></div>
+    </section>
+
+    <section class="section" id="about">
+        <div class="container">
+            <p class="section-label">ABOUT ME</p>
+            <h2 class="section-title">Crafting the Future with Code</h2>
+            <p class="about-para">I'm a Computer Science Engineering student at DDU Gorakhpur University with a deep
+                passion for technology. I thrive at the intersection of AI and full-stack web development — constantly
+                building innovative applications that solve real-world problems with clean, efficient code.</p>
+            <div class="about-cards">
+                <div class="about-card">
+                    <div class="about-icon"><i class="fas fa-brain"></i></div>
+                    <p>Artificial Intelligence</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon"><i class="fas fa-globe"></i></div>
+                    <p>Full-Stack Development</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon"><i class="fas fa-code"></i></div>
+                    <p>Python Development</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-icon"><i class="fas fa-shield-halved"></i></div>
+                    <p>Web Technologies</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt-bg" id="skills">
+        <div class="container">
+            <p class="section-label">SKILLS</p>
+            <h2 class="section-title">Technical Proficiency</h2>
+            <div class="skills-list">
+                <div class="skill-item">
+                    <div class="skill-meta"><span>Python</span><span>85%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill s1" data-width="85"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-meta"><span>C Programming</span><span>70%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill s2" data-width="70"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-meta"><span>HTML & Web Dev</span><span>80%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill s3" data-width="80"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-meta"><span>JavaScript</span><span>70%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill s4" data-width="70"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-meta"><span>React & Frontend</span><span>75%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill s5" data-width="75"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-meta"><span>Blogging & Content</span><span>80%</span></div>
+                    <div class="skill-bar">
+                        <div class="skill-fill s6" data-width="80"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="languages-box">
+                <h3>Languages</h3>
+                <div class="lang-row"><span>Hindi</span><span class="lang-tag fluent">Fluent</span></div>
+                <div class="lang-row"><span>English</span><span class="lang-tag fluent">Fluent</span></div>
+                <div class="lang-row"><span>Urdu</span><span class="lang-tag written">Written</span></div>
+                <div class="lang-row"><span>Arabic</span><span class="lang-tag written">Written</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="certifications">
+        <div class="container">
+            <p class="section-label">CERTIFICATIONS</p>
+            <h2 class="section-title">Achievements & Credentials</h2>
+            <div class="cert-grid">
+                <div class="cert-card">
+                    <div class="cert-icon purple"><i class="fas fa-award"></i></div>
+                    <h4>AI Workshop at IIT BHU</h4>
+                    <p>Techgyan, 2025</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon blue"><i class="fas fa-award"></i></div>
+                    <h4>AI Hackathon — IIT BHU</h4>
+                    <p>Hackathon Participation Certificate</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon orange"><i class="fas fa-award"></i></div>
+                    <h4>Python Programming Hackathon</h4>
+                    <p>IIT BHU</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon indigo"><i class="fas fa-award"></i></div>
+                    <h4>Samsung Innovation Campus</h4>
+                    <p>Coding & Programming — Roll No: 06593</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon teal"><i class="fas fa-award"></i></div>
+                    <h4>Python Workshop Certification</h4>
+                    <p>LetsUpgrade</p>
+                </div>
+                <div class="cert-card">
+                    <div class="cert-icon green"><i class="fas fa-award"></i></div>
+                    <h4>Deloitte Technology Virtual</h4>
+                    <p>Deloitte — Technology Job Simulation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt-bg" id="projects">
+        <div class="container">
+            <p class="section-label">PROJECTS</p>
+            <h2 class="section-title">Current Work</h2>
+            <p class="section-sub">Currently building exciting projects. More coming soon!</p>
+            <div class="project-card">
+                <div class="project-top">
+                    <div class="project-icon"><i class="fas fa-folder"></i></div>
+                    <div class="project-links">
+                        <a href="https://github.com/thethinkingstack13-eng" target="_blank"><i
+                                class="fab fa-github"></i></a>
+                        <a href="#"><i class="fas fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <h4>Professional Portfolio</h4>
+                <p>A modern, responsive portfolio website showcasing my journey as an AI & Full-Stack Developer.</p>
+                <div class="project-tags"><span>React</span><span>Tailwind CSS</span><span>Framer Motion</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" id="education">
+        <div class="container">
+            <p class="section-label">EDUCATION</p>
+            <h2 class="section-title">Academic Journey</h2>
+            <div class="timeline">
+                <div class="timeline-line"></div>
+                <div class="timeline-item">
+                    <div class="tl-dot active"></div>
+                    <div class="tl-card">
+                        <div class="tl-date"><i class="fas fa-calendar"></i> 2024 — 2028 <span
+                                class="tl-badge">CURRENT</span></div>
+                        <h4>B.Tech in Computer Science & Engineering</h4>
+                        <p class="tl-org">Deen Dayal Upadhyaya Gorakhpur University</p>
+                        <p class="tl-desc">Focused on AI and full-stack web development with active participation in
+                            hackathons and tech workshops.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <div class="tl-date"><i class="fas fa-calendar"></i> 2025</div>
+                        <h4>AI Workshop & Hackathons</h4>
+                        <p class="tl-org">IIT BHU (Varanasi)</p>
+                        <p class="tl-desc">Participated in the Techgyan AI Workshop, AI Hackathon, and Python
+                            Programming Hackathon at one of India's premier technical institutes.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="tl-dot"></div>
+                    <div class="tl-card">
+                        <div class="tl-date"><i class="fas fa-calendar"></i> 2024 — 2025</div>
+                        <h4>Industry Certifications</h4>
+                        <p class="tl-org">Samsung, Deloitte, LetsUpgrade</p>
+                        <p class="tl-desc">Earned certifications in coding, programming, and AI from leading
+                            organizations and global tech companies.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section alt-bg" id="contact">
+        <div class="container">
+            <p class="section-label">CONTACT</p>
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-sub">I'm always open to discussing new projects, internship opportunities, or just having
+                a chat about tech.</p>
+            <div class="contact-grid">
+                <a href="mailto:thethinkingstack13@gmail.com" class="contact-card">
+                    <div class="contact-icon email"><i class="fas fa-envelope"></i></div>
+                    <h4>Email</h4>
+                    <p>thethinkingstack13@gmail.com</p>
+                </a>
+                <a href="https://linkedin.com/in/anam-khan-aa1395335" target="_blank" class="contact-card">
+                    <div class="contact-icon linkedin"><i class="fab fa-linkedin-in"></i></div>
+                    <h4>LinkedIn</h4>
+                    <p>linkedin.com/in/anam-khan-aa1395335</p>
+                </a>
+                <a href="https://github.com/thethinkingstack13-eng" target="_blank" class="contact-card">
+                    <div class="contact-icon github"><i class="fab fa-github"></i></div>
+                    <h4>GitHub</h4>
+                    <p>github.com/thethinkingstack13-eng</p>
+                </a>
+            </div>
+            <div class="fun-fact"><i class="fas fa-music"></i> Fun fact: I also love singing and have performed at
+                school festivals!</div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2026 Anam Khan. All rights reserved.</p>
+        <p>Built with <i class="fas fa-heart"></i> and passion</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
